@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<gresources>
+  <gresource prefix="/org/tianwang/xplayer/icons/scalable/actions">
+    <file alias="xplayer-preferences-system-symbolic.svg">icons/preferences-system-symbolic.svg</file>
+    <file alias="xplayer-utilities-system-monitor-symbolic.svg">icons/utilities-system-monitor-symbolic.svg</file>
+    <file alias="xplayer-folder-open-symbolic.svg">icons/folder-open-symbolic.svg</file>
+    <file alias="xplayer-list-add-symbolic.svg">icons/list-add-symbolic.svg</file>
+    <file alias="xplayer-document-edit-symbolic.svg">icons/document-edit-symbolic.svg</file>
+    <file alias="xplayer-edit-delete-symbolic.svg">icons/edit-delete-symbolic.svg</file>
+    <file alias="xplayer-list-remove-symbolic.svg">icons/list-remove-symbolic.svg</file>
+    <file alias="xplayer-go-up-symbolic.svg">icons/go-up-symbolic.svg</file>
+    <file alias="xplayer-go-down-symbolic.svg">icons/go-down-symbolic.svg</file>
+    <file alias="xplayer-media-skip-backward-symbolic.svg">icons/media-skip-backward-symbolic.svg</file>
+    <file alias="xplayer-media-seek-backward-symbolic.svg">icons/media-seek-backward-symbolic.svg</file>
+    <file alias="xplayer-media-playback-stop-symbolic.svg">icons/media-playback-stop-symbolic.svg</file>
+    <file alias="xplayer-media-playback-start-symbolic.svg">icons/media-playback-start-symbolic.svg</file>
+    <file alias="xplayer-media-playback-pause-symbolic.svg">icons/media-playback-pause-symbolic.svg</file>
+    <file alias="xplayer-media-seek-forward-symbolic.svg">icons/media-seek-forward-symbolic.svg</file>
+    <file alias="xplayer-media-skip-forward-symbolic.svg">icons/media-skip-forward-symbolic.svg</file>
+    <file alias="xplayer-view-more-symbolic.svg">icons/view-more-symbolic.svg</file>
+    <file alias="xplayer-audio-volume-high-symbolic.svg">icons/audio-volume-high-symbolic.svg</file>
+    <file alias="xplayer-audio-volume-muted-symbolic.svg">icons/audio-volume-muted-symbolic.svg</file>
+    <file alias="xplayer-pan-down-symbolic.svg">icons/pan-down-symbolic.svg</file>
+    <file alias="xplayer-pan-up-symbolic.svg">icons/pan-up-symbolic.svg</file>
+    <file alias="xplayer-view-refresh-symbolic.svg">icons/view-refresh-symbolic.svg</file>
+  </gresource>
+  <gresource prefix="/org/tianwang/xplayer/icons/scalable/apps">
+    <file>org.tianwang.xplayer.svg</file>
+  </gresource>
+</gresources>

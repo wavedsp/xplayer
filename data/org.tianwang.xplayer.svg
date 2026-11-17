@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <title>XPlayer: WinSap waveform inside one four-color ring</title>
+  <defs>
+    <linearGradient id="center" gradientUnits="userSpaceOnUse" x1="56" y1="40" x2="200" y2="224">
+      <stop offset="0" stop-color="#202832"/>
+      <stop offset="1" stop-color="#040609"/>
+    </linearGradient>
+    <linearGradient id="green" gradientUnits="userSpaceOnUse" x1="36" y1="28" x2="224" y2="228">
+      <stop offset="0" stop-color="#A0FF8A"/>
+      <stop offset="0.45" stop-color="#23DF36"/>
+      <stop offset="1" stop-color="#07851A"/>
+    </linearGradient>
+    <linearGradient id="orange" gradientUnits="userSpaceOnUse" x1="36" y1="28" x2="224" y2="228">
+      <stop offset="0" stop-color="#FFE2C2"/>
+      <stop offset="0.45" stop-color="#FFB570"/>
+      <stop offset="1" stop-color="#D6752B"/>
+    </linearGradient>
+    <linearGradient id="red" gradientUnits="userSpaceOnUse" x1="36" y1="28" x2="224" y2="228">
+      <stop offset="0" stop-color="#FFC4B8"/>
+      <stop offset="0.45" stop-color="#FF5048"/>
+      <stop offset="1" stop-color="#A90E22"/>
+    </linearGradient>
+    <linearGradient id="blue" gradientUnits="userSpaceOnUse" x1="36" y1="28" x2="224" y2="228">
+      <stop offset="0" stop-color="#B4DFFF"/>
+      <stop offset="0.45" stop-color="#428EFF"/>
+      <stop offset="1" stop-color="#123A9B"/>
+    </linearGradient>
+    <linearGradient id="rim" gradientUnits="userSpaceOnUse" x1="36" y1="28" x2="224" y2="228">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.85"/>
+      <stop offset="0.5" stop-color="#FFFFFF" stop-opacity="0.2"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.4"/>
+    </linearGradient>
+    <radialGradient id="sheen" gradientUnits="userSpaceOnUse" cx="128" cy="128" r="116">
+      <stop offset="0.75862" stop-color="#000000" stop-opacity="0.35"/>
+      <stop offset="0.80" stop-color="#FFFFFF" stop-opacity="0.05"/>
+      <stop offset="0.87" stop-color="#FFFFFF" stop-opacity="0.30"/>
+      <stop offset="0.95" stop-color="#000000" stop-opacity="0.02"/>
+      <stop offset="1" stop-color="#000000" stop-opacity="0.28"/>
+    </radialGradient>
+  </defs>
+  <path fill="url(#center)" d="M244 128 A116 116 0 1 1 12 128 A116 116 0 1 1 244 128 Z"/>
+  <path fill="url(#green)" d="M12 128 A116 116 0 0 1 128 12 L128 40 A88 88 0 0 0 40 128 Z"/>
+  <path fill="url(#orange)" d="M128 12 A116 116 0 0 1 244 128 L216 128 A88 88 0 0 0 128 40 Z"/>
+  <path fill="url(#red)" d="M244 128 A116 116 0 0 1 128 244 L128 216 A88 88 0 0 0 216 128 Z"/>
+  <path fill="url(#blue)" d="M128 244 A116 116 0 0 1 12 128 L40 128 A88 88 0 0 0 128 216 Z"/>
+  <path fill="url(#sheen)" d="M244 128 A116 116 0 1 1 12 128 A116 116 0 1 1 244 128 Z M216 128 A88 88 0 1 0 40 128 A88 88 0 1 0 216 128 Z"/>
+  <path fill="none" stroke="url(#rim)" stroke-width="1.5" d="M243 128 A115 115 0 1 1 13 128 A115 115 0 1 1 243 128 Z"/>
+  <path fill="#FF1C1C" d="M42 128 L47.059 128 L47.059 122.857 L62.235 122.857 L62.235 117.714 L67.294 117.714 L67.294 107.429 L77.412 107.429 L77.412 117.714 L82.471 117.714 L82.471 86.857 L92.588 86.857 L92.588 56 L97.647 56 L97.647 86.857 L107.765 86.857 L107.765 76.571 L112.824 76.571 L112.824 92 L122.941 92 L122.941 117.714 L128 117.714 L128 107.429 L143.176 107.429 L143.176 102.286 L153.294 102.286 L153.294 76.571 L158.353 76.571 L158.353 92 L168.471 92 L168.471 102.286 L173.529 102.286 L173.529 107.429 L183.647 107.429 L183.647 102.286 L188.706 102.286 L188.706 92 L198.824 92 L198.824 117.714 L203.882 117.714 L203.882 128 L208.941 128 L208.941 133.143 L214 133.143 L214 138.286 L198.824 138.286 L198.824 153.714 L188.706 153.714 L188.706 138.286 L183.647 138.286 L183.647 133.143 L173.529 133.143 L173.529 138.286 L168.471 138.286 L168.471 153.714 L158.353 153.714 L158.353 200 L153.294 200 L153.294 169.143 L143.176 169.143 L143.176 133.143 L122.941 133.143 L122.941 164 L112.824 164 L112.824 169.143 L107.765 169.143 L107.765 179.429 L97.647 179.429 L97.647 194.857 L92.588 194.857 L92.588 169.143 L82.471 169.143 L82.471 133.143 L77.412 133.143 L77.412 153.714 L67.294 153.714 L67.294 138.286 L62.235 138.286 L62.235 133.143 L42 133.143 Z"/>
+</svg>

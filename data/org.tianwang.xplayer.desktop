@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=XPlayer
+Comment=WaveDSP playlist player and XSap companion
+Exec=xplayer %F
+Icon=org.tianwang.xplayer
+Terminal=false
+Categories=AudioVideo;Audio;Player;
+MimeType=audio/x-wav;audio/mpeg;audio/x-ms-wma;audio/flac;audio/ogg;
+StartupNotify=true
+StartupWMClass=org.tianwang.xplayer
