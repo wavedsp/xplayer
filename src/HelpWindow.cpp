@@ -88,7 +88,7 @@ void ApplyTheme(const HelpTheme& theme)
     css += ".xhelp-page label.xhelp-value { font-size: 10pt; }\n";
     css += ".xhelp-cell { padding: 3px 6px; }\n";
     css += ".xhelp-shaded { background-color: " + CssColor(theme.rule) + "; }\n";
-    helpCss->load_from_string(css);
+    helpCss->load_from_data(css);
 }
 
 // Rebuilds the page for the markup, replacing what the column held.
