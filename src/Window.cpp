@@ -323,7 +323,8 @@ Window::~Window()
     rebuilding_ = true;
     trackView_.set_model({});
     trackMenu_.unparent();
-    unset_child();
+    //  GTK has already destroyed the window (and its tree) when it was closed; only a live one needs this
+    if (gobj()) unset_child();
 }
 
 void Window::buildMenu(const Glib::RefPtr<Gtk::Application>& application)
