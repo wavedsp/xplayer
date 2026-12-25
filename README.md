@@ -4,7 +4,7 @@ XPlayer is the native Ubuntu playlist player in the WaveDSP audio pair:
 **XPlayer + XSap** corresponds to **WPlayer + WinSap** on Windows. It uses C++17,
 gtkmm 4 and GStreamer, not WPF, Wine or the Windows audio engine.
 
-## Build on Ubuntu 24.04
+## Build on Ubuntu 24.04 or later
 
 GStreamer is an external dependency installed through Ubuntu's package manager.
 The application does not download codecs, contact media services, or convert
@@ -19,10 +19,18 @@ sudo apt install build-essential cmake pkg-config libgtkmm-4.0-dev \
     gstreamer1.0-plugins-ugly gstreamer1.0-libav
 # Ubuntu 24.10 or later only: use the system TagLib 2
 sudo apt install libtag-dev
+./build.sh
+./build/xplayer
+```
+
+`build.sh` configures, builds and runs the tests. `--clean` starts from scratch,
+`--no-test` skips the tests, `--install` also installs, and `-D` options are
+passed on to CMake. The same by hand:
+
+```sh
 cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build -j
 ctest --test-dir build --output-on-failure
-./build/xplayer
 ```
 
 XPlayer builds with gtkmm 4.10 or later, including Ubuntu 24.04's gtkmm 4.10.
